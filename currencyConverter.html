@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style_currency.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>CURRENCY CONVERTER</h2>
+        <form>
+            <div class="dropdown">
+                <div class="top">
+                    <p>Enter Amount :-</p><input id="inpu" type="text" autocomplete="off">
+                    <div id="txt1"></div>
+                </div>
+                <div class="bottom">
+                    <div class="from">
+                        <img src="https://flagsapi.com/IN/flat/64.png">
+                        <select name="from">
+                            <option value="USD">USD</option>
+                            <option value="INR">INR</option>
+                            <option value="AUD">AUD</option>
+                        </select>
+                    </div>
+                    <img  src="https://thumbs.dreamstime.com/b/art-illustration-left-right-arrows-icon-symbol-173332535.jpg" height="50px" id="arrow">
+                    <div class="to">
+                        <img src="https://flagsapi.com/US/flat/64.png">
+                        <select name="to">
+                            <option value="USD">USD</option>
+                            <option value="INR">INR</option>
+                            <option value="AUD">AUD</option>
+                        </select>
+                    </div>
+                </div>
+                 
+            </div>
+            <button id="butt">GET EXCHANGE RATE</button>
+        </form>
+    </div>
+     <script src="c.js"></script>
+    <script src="script_currency.js"></script>
+   
+</body>
+
+</html>
