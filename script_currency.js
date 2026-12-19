@@ -54,6 +54,9 @@ button.addEventListener("click", async (evt) => {
   let final = b[code1.value.toLowerCase()][code2.value.toLowerCase()] * amount;
   txt.innerText = `${final} ${code2.value}`;
 });
+
+
+
 arrow.addEventListener("click",()=>{
   let t = code1.value;
   code1.value = code2.value;

@@ -1,75 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
- .container{
-    width:90%;
-    max-width:40rem;
-    border:none;
-    background-color: antiquewhite;
-    padding:20px;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-    display:flex;
-    justify-content:center;
-    background-color:burlywood;
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #21113f, #542b83, #8e54a8);
 }
 
-h2{
-    text-align:center;
+/* Main Card */
+
+.container {
+    width: 90%;
+    max-width: 550px;
+    padding: 40px;
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
 }
 
-.top{
-    display:flex;
-    align-items:center;
-    gap:30px;
-    margin-top:20px;
+/* Heading */
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
 }
 
-.bottom{
-    display:flex;
-    align-items:center;
-    gap:80px;
-    margin-top:60px;
-    margin-left :70px;
+h2 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #40205f;
+    letter-spacing: 1px;
+}
+
+.heading p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #888;
+}
+
+/* Amount Section */
+
+.top {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.top label {
+    font-size: 15px;
+    font-weight: 500;
+    color: #444;
+}
+
+#inpu {
+    width: 100%;
+    height: 55px;
+    padding: 0 16px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    outline: none;
+    font-size: 17px;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+#inpu:focus {
+    border-color: #8646b5;
+    box-shadow: 0 0 8px rgba(134, 70, 181, 0.2);
+}
+
+#txt1 {
+    width: 100%;
+    min-height: 15px;
+    color: #542b83;
+    font-size: 14px;
+}
+
+/* Currency Selection */
+
+.bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.currency-box {
+    flex: 1;
+}
+
+.currency-box > p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
 }
 
 .from,
-.to{
-    
-  
-    height: 4rem;
-    width:9rem;
-    display:flex;
-    align-items:center;
-    gap:10px;
+.to {
+    height: 65px;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background: #faf8fc;
 }
 
-#txt1{
-     border:none;
-    background:white;
-    width:200px;
-    padding:8px;
-    height:10px;
-      display:flex;
-    align-items:center;
-    margin:0;
+.from img,
+.to img {
+    width: 32px;
+    height: 25px;
+    object-fit: cover;
+    border-radius: 4px;
 }
-form button{
-    margin-top:20%;
-  background-color: purple;
-  color: white;
-  height: 50px;
-  width: 30rem;
-  border: none;
-  border-radius: 20px;
-margin-left: 50px;
-}
-select{
-     border: none;
-    height:25px;
+
+select {
+    width: 100%;
+    border: none;
     outline: none;
-    background-color: antiquewhite;
-    font-size: 1rem;
+    background: transparent;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    color: #40205f;
+    cursor: pointer;
 }
-#arrow:hover{
-    border : 2px solid black;
+
+.swap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+#arrow {
+    width: 38px;
+    height: 38px;
+    padding: 7px;
+    border-radius: 50%;
+    background: #f0e5f8;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#arrow:hover {
+    transform: rotate(180deg);
+    background: #dfc6f2;
+}
+
+/* Button */
+
+form button {
+    width: 100%;
+    height: 55px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #542b83, #9b59b6);
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(84, 43, 131, 0.3);
+}
+
+form button:active {
+    transform: scale(0.98);
+}
+
+/* Responsive */
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 25px 20px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .bottom {
+        gap: 8px;
+    }
+
+    .from,
+    .to {
+        padding: 6px;
+        gap: 5px;
+    }
+
+    .from img,
+    .to img {
+        width: 25px;
+        height: 20px;
+    }
+
+    select {
+        font-size: 12px;
+    }
+
+    #arrow {
+        width: 32px;
+        height: 32px;
+    }
 }
